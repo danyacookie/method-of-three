@@ -1,6 +1,6 @@
 # Optional translations
 
-These optional materials describe the working first edition. The canonical English documentation is in the repository root. This directory contains optional translations for readers who prefer a different language. Browser translation is another option, but check translated details against the English protocol.
+These optional materials describe the first edition (v1.0.0). The canonical English documentation is in the repository root. This directory contains optional translations for readers who prefer a different language. Browser translation is another option, but check translated details against the English protocol.
 
 ## Russian (ru)
 
@@ -12,7 +12,7 @@ See [translation policy](../CONTRIBUTING.md).
 
 ## Localized introductions and common questions
 
-These concise, AI-assisted translations describe the working first-edition protocol in locally natural terminology. They are provisional pending native-speaker review; the complete English protocol remains authoritative. No new method rules or evidence claims are introduced.
+These concise, AI-assisted translations describe the first-edition protocol in locally natural terminology. They are provisional pending native-speaker review; the complete English protocol remains authoritative. No new method rules or evidence claims are introduced.
 
 | Language | Guide |
 |---|---|

@@ -1,7 +1,7 @@
 # The Method of Three (Threepair)
 ## A three-unit brainstorming and rotating peer-critique method
 
-**First edition · working text · 29 December 2026**
+**First edition · v1.0.0 · 29 December 2026**
 
 **Concept originator:** Daniel Phomeen ([danyacookie](https://github.com/danyacookie))
 

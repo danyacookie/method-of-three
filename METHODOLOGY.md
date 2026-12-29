@@ -1,5 +1,5 @@
 # The Method of Three (Threepair)
-**First edition · working English canonical text · 29 December 2026**
+**First edition · v1.0.0 · canonical English text · 29 December 2026**
 
 **Concept originator:** Daniel Phomeen
 
@@ -92,4 +92,4 @@ Threepair does not guarantee originality, complete objectivity or superior resul
 
 ## 8. Origin and license
 
-Daniel Phomeen proposed Threepair on 29 December 2026. The first edition is under author review. See the [publication record](PUBLICATION.md). The method is open to practice; documentation is licensed under [CC BY 4.0](LICENSE). Cite the originator and relevant edition.
+Daniel Phomeen proposed Threepair on 29 December 2026. The first edition (v1.0.0) was published on 29 December 2026. See the [publication record](PUBLICATION.md). The method is open to practice; documentation is licensed under [CC BY 4.0](LICENSE). Cite the originator and relevant edition.

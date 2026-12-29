@@ -6,8 +6,10 @@ Concept originator: Daniel Phomeen
 
 Initial formulation and public documentation: 29 December 2026
 
+First official edition: **v1.0.0**, 29 December 2026
+
 Canonical language: English
 
-The first edition is undergoing author review. The same-day repository commits and tagged working snapshots document the development of this single first edition; they are not separate completed editions. Original Git snapshots and their publication timestamps are retained without rewriting history. The final first-edition release will be identified after author review.
+The first edition incorporates the author's refinements made before publication. The repository's original development commits and their timestamps remain intact; they do not represent separate official editions.
 
-Refer to the [current canonical methodology](METHODOLOGY.md) and [citation metadata](CITATION.cff). Substantive future changes may receive a concise publication note with their rationale. Routine editorial, formatting, localization and discoverability changes remain in the Git history rather than a public changelog.
+Refer to the [canonical methodology](METHODOLOGY.md), [official release](https://github.com/danyacookie/method-of-three/releases/tag/v1.0.0) and [citation metadata](CITATION.cff). Future substantive editions may receive a concise publication note. Routine editorial and localization changes belong in the Git history.
