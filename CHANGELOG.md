@@ -4,6 +4,7 @@
 
 - Clarified the method in the README; added linked English and Russian FAQs covering common brainstorming, design critique, game design and AI-agent questions.
 - Kept all main public documentation in English; optional translations are available only through the separate translations directory.
+- Added nine optional localized introductions and common questions (Simplified Chinese, Spanish, Portuguese, German, Japanese, French, Arabic, Hindi and Indonesian), marked as provisional translations.
 - No change to the protocol, origin date or frozen v0.1.0 release.
 
 ## 0.1.0 — 2026-12-29
