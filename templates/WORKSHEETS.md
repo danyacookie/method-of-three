@@ -1,62 +1,56 @@
-# Copyable worksheets
+# Threepair v0.2.0 — copyable worksheets
 
-## Shared brief
+## 1. Frame: shared brief
 
-- Challenge:
-- Audience / participants:
-- Intended outcome:
-- Resources and limits:
-- Must preserve:
-- Decisions genuinely open:
-- Evidence / facts:
-- Time budget:
-- Decision criteria:
+- Opportunity or challenge (open or focused):
+- Audience / relevant context:
+- Intended creative outcome:
+- Creative units A / B / C and membership:
+- Pair order, time and resources:
+- Constraints and shared evidence:
+- What is intentionally open:
 
-## Concept v0.1
+## 2. Forge: concept v0.1
 
-- Pair: AB / AC / BC
-- Co-authors:
-- Date / version:
-- Title (working):
-- One-sentence premise and hook:
-- Target audience / player promise:
-- Core loop or main process:
-- Session / user flow:
-- Replayability / long-term value:
-- Key mechanics and interactions:
-- Constraints and feasibility:
-- Visual / experience direction:
-- References and distinctiveness:
-- Open questions / assumptions:
-- Biggest risks:
-- Smallest meaningful prototype:
-- Links / sketches:
+- Pair AB / AC / BC:
+- Co-author units:
+- Concept ID, date, version:
+- Title and one-sentence premise:
+- Explanation, audience, rationale:
+- Relevant mechanics / process / user experience:
+- Assumptions, constraints, practical scope:
+- References, distinctiveness, uncertainties:
+- Sketches/links (optional):
+- Potential small test (optional):
 
-## Independent critique
+Freeze first-draft sets together before distributing reviews.
+
+## 3. Roast: independent critique
 
 - Reviewed concept ID and version:
-- Reviewer (outside the author pair):
-- Did I participate in creating this concept? **No** (required).
-- My understanding of the concept:
-- What works and should be retained:
-- Most important risks: reason, evidence or hypothesis, consequence.
-- Key uncertainties / questions:
-- One or more possible improvements and trade-offs:
-- Cheapest meaningful test:
-- What outcome would change my view:
+- Assigned outside unit:
+- Did any reviewer participate in creating this concept? **No** (required).
+- Our understanding of the concept:
+- Strengths worth retaining:
+- Most consequential risks, evidence or assumptions:
+- Questions / unknowns:
+- Suggested changes, trade-offs, evidence or possible tests:
 
-## Pair response and revision
+## 4. Refine: original pair response
 
-| Review point | Decision: change / test / reject / defer | Rationale | Evidence or next action |
-|---|---|---|---|
-| | | | |
+| Review point | Change / retain / question / evidence needed | Rationale and revision |
+|---|---|---|
+| | | |
 
-## Final triad decision
+- Revised concept ID and version:
+- Link to frozen original and independent review:
 
-| Concept | Fit to brief | Main hypothesis / risk | Prototype cost | Evidence / uncertainty | Next experiment |
-|---|---|---|---|---|---|
-| AB | | | | | |
-| AC | | | | | |
-| BC | | | | | |
+## 5. Handoff: Reviewed Concepts
 
-Record decisions, why, who owns follow-up, and what would change the decision. A numerical scoring system is optional, not inherent to the method.
+| Concept ID | Author pair | Frozen draft | Outside unit / critique | Revised concept / response |
+|---|---|---|---|---|
+| AB | AB | | C | |
+| AC | AC | | B | |
+| BC | BC | | A | |
+
+Add rows for additional concepts. Confirm that each of the three pairings produced at least one concept and that every concept has its assigned non-author review and original-pair response. Handoff all outputs to all three units. No voting, ranking, winner, implementation or downstream decision is required.

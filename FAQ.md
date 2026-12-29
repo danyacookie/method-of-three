@@ -1,47 +1,51 @@
-# Threepair FAQ: brainstorming in pairs, peer critique and three-person teams
+# Threepair FAQ: brainstorming in pairs, peer critique and three creative units
 
-**The Method of Three (Threepair)** is Daniel Phomeen's proposed open method for creative collaboration, first formulated and published on 29 December 2026. See the [canonical protocol](METHODOLOGY.md) and [original release v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0). This guide explains the existing method; it does not add requirements or claim demonstrated effectiveness.
+**The Method of Three (Threepair)** is Daniel Phomeen's proposed open ideation and critique method, first formulated and published on 29 December 2026. This FAQ describes v0.2.0. See the [canonical protocol](METHODOLOGY.md) and [original release v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0).
 
 ## Is there a brainstorming method for exactly three people, with two creators and one critic?
 
-Threepair uses exactly that arrangement. With participants A, B and C, the three possible co-author pairs are AB, AC and BC. C independently reviews AB's concept, B reviews AC's, and A reviews BC's. The reviewer did not participate in the formation of the concept they review. All three rotate through authorship and critique.
+Threepair uses that arrangement in its simplest form. Three creative units A, B and C form AB, AC and BC. C reviews AB's concept, B reviews AC's, and A reviews BC's. The reviewer did not participate in the formation of the concept it reviews. Each unit co-creates twice and reviews once.
 
-## How do you separate idea generation from idea evaluation in a small creative team?
+## Can three teams or departments use it instead of three people?
 
-Keep the third participant outside each pair's ideation session. The authors may develop and question ideas together, but formal evaluation is a later phase. Prefer freezing all three written concepts before anyone shares an outside critique. This protects unfinished ideas from interruptions and gives the reviewer a specific artifact to examine.
+Yes. Exactly three distinct creative units is the invariant; units can consist of different numbers of people. Keep the membership and role boundaries separate throughout the cycle. No one who authored a concept may review it on behalf of the outside unit. Agree on comparable conditions, and apply the non-competitive mindset to every member. A fourth unit changes the structure.
 
-## How can a team brainstorm in pairs without leaving someone out?
+## Can we brainstorm unrelated ideas, or must everyone solve the same problem?
 
-Run the three unordered pairings sequentially or on different days. Each member contributes to two author sessions and reviews the remaining pair's work. During a pairing, the non-author can reflect independently or take a break without directing the pair. For a larger team, separate three-person groups can run their own cycles.
+Both are possible. Open Ideation explores a broad field (e.g. three different games or fashion collections); Focused Ideation generates different responses to a defined challenge (e.g. naming a team or improving a business). The brief changes, but the pairing, independent critique, revision and handoff do not.
 
-## Is this the same as pair brainstorming, dyadic ideation, or design critique?
+## How do you separate idea generation from idea evaluation?
 
-They are related practices, not interchangeable names. Pair brainstorming is the creation format; the peer critique is the evaluation format. Threepair combines both in a complete three-person rotation, with a distinct handoff and a reviewer outside each pair. A single paired brainstorming session with an external reviewer is only one part of the cycle.
+Keep the third unit outside each pair's ideation session. Co-authors may develop and question ideas together, but formal critique is a later phase. Freeze all first-draft concept sets before sharing outside reviews. After review, the original pair refines its work and shares the revised concepts with the triad.
 
-## How is Threepair different from Troika Consulting, 1-2-4-All and Design Studio?
+## How do teams avoid competition or bias between pairs?
 
-Troika Consulting rotates a client and two consultants. Threepair rotates two co-authors and one subsequent critic of their concept. 1-2-4-All moves through individual, paired and larger-group discussion; it does not require all three possible pairs. Design Studio combines sketching and critique, but does not prescribe this exact three-person author/reviewer rotation. See [related research and methods](REFERENCES.md) for links, distinctions and limits.
+Threepair is not a tournament. A participant should approach each pairing afresh rather than trying to outdo their previous idea or another pair. Do not deliberately transfer ideas or use previous sessions as a benchmark. Critique the artifact, not its authors; do not retaliate or reward friends. Independence from creation is not a guarantee of impartiality.
+
+## How is Threepair different from pair brainstorming, Troika Consulting, 1-2-4-All and Design Studio?
+
+Pair brainstorming or dyadic ideation is a creation format. Threepair combines it with non-author critique and original-pair refinement in a complete rotation. Troika Consulting rotates a client and two consultants, not two co-authors and their subsequent critic. 1-2-4-All expands through groups of different sizes; Design Studio combines sketching and critique without prescribing this exact rotation. See [related work](REFERENCES.md).
 
 ## Can Threepair be used for game design and indie game development?
 
-Yes, it was proposed for game design. Each pair might produce a medium-depth game concept or GDD with a hook, core loop, mechanics, audience, replayability, constraints and a cheap prototype. The non-author examines the written concept for uncertainties and suggests a meaningful test. The team then compares the evidence rather than voting on polished pitches. See the [game design example](METHODOLOGY.md#5-practical-example-game-design) and [worksheets](templates/WORKSHEETS.md).
+Yes. Each pair might produce a medium-depth GDD with its hook, core loop, mechanics, audience, replayability and constraints. The reviewer identifies uncertainties and suggests improvements. The original pair refines the concept. The result is a collection of reviewed game ideas, not a mandated production plan. See the [examples](METHODOLOGY.md#5-examples-and-possible-cadence) and [worksheets](templates/WORKSHEETS.md).
 
-## Can it be used for product discovery, design workshops or research?
+## Can it be used for product discovery, design workshops, naming or research?
 
-The same structure can explore an early product feature, service concept, research proposal or creative direction when three peers share one brief and genuinely need alternative ideas. The artifact and review criteria should fit the domain. For a simple decision, the extra sessions may cost more than they contribute.
+Yes, if three distinct units need to explore concepts or alternative approaches. Adapt the artifact and review to the domain. A small obvious task may not merit three pair sessions.
 
-## How do you run an independent peer review of an idea?
+## What happens after the three critiques?
 
-Read the frozen concept without an author presentation. Explain it in your own words, identify what works, name consequential assumptions and failure modes, ask questions, and propose a low-cost test that could change your judgment. The reviewer is outside its authorship but not necessarily unbiased; critique is not a veto. The original pair owns the revision.
+Each original pair addresses its review and saves a revised concept with a record of its response. The three units reunite or share asynchronously, handing off all reviewed and revised concepts. At least three concepts must have completed the cycle. Threepair ends here: there is no required vote, score, winner, merged concept, prototype or implementation. A separate decision process may follow.
 
 ## Can three AI agents brainstorm and critique each other's ideas?
 
-An experimental adaptation uses three stable roles and isolated creation and reviewer contexts. Each reviewer receives only the shared brief, its assigned frozen concept and authorized evidence; it does not receive the pair's brainstorming transcript. An operator manages the workflow and makes final decisions. Merely role-playing three voices in one chat is not equivalent. See [experimental AI-agent protocol](AI-AGENTS.md) for boundaries, prompts and evaluation. There is no established performance claim.
+An experimental adaptation uses three stable creative units with isolated creation and reviewer contexts. Critics access the shared brief, frozen concept and authorized evidence, not the pair's brainstorming transcript. A human operator oversees the workflow and downstream decisions. Role-playing three voices in one chat is not equivalent. See [experimental AI-agent protocol](AI-AGENTS.md).
 
 ## Does the method guarantee original ideas or better results?
 
-No. Prior-art search, user research and prototypes remain necessary. The main hypothesis is that protecting collaborative ideation and separating outside critique may improve the quality of decisions. Compare a trial against your usual brainstorming process using similar person-time, concrete risks identified and outcomes of actual tests. No scientific comparison of Threepair itself has been published here.
+No. The hypothesis is that separate dialogue and constructive non-author critique may help. Compare against usual ideation with similar time and resources; observe distinctness, consequential risks identified and useful revisions. Actual user research and prototypes remain useful downstream. No scientific comparison of Threepair itself has been published here.
 
 ## Who proposed the Method of Three and how can I cite it?
 
-Daniel Phomeen proposed the documented arrangement on 29 December 2026. The initial public edition is [v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0). Use [CITATION.cff](CITATION.cff) for citation metadata. The method is open for practice; documentation is [CC BY 4.0](LICENSE). The date records this formulation, not an exhaustive claim of worldwide novelty.
+Daniel Phomeen proposed it on 29 December 2026. The initial public edition is [v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0); see [CITATION.cff](CITATION.cff) for current citation metadata. The method is open for practice; documentation is [CC BY 4.0](LICENSE). The date records the known formulation, not an exhaustive claim of worldwide novelty.

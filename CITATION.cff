@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use or discuss this methodology, please cite its original formulation."
-title: "The Method of Three (Threepair): A Rotating Peer-Critique Method for Creative Teams of Exactly Three"
+message: "If you use or discuss this methodology, please cite its originator and relevant version."
+title: "The Method of Three (Threepair): A Rotating Peer-Critique Method for Three Creative Units"
 authors:
   - given-names: Daniel
     family-names: Phomeen
-version: "0.1.0"
+version: "0.2.0"
 date-released: 2026-12-29
 url: "https://github.com/danyacookie/method-of-three"
-abstract: "A proposed creative collaboration method comprising exactly three participants, three distinct paired authoring sessions, and critiques by the respective non-author."
+abstract: "A proposed creative collaboration method comprising exactly three creative units, three distinct author pairings, independent critique by the respective non-author unit, original-pair refinement, and handoff of all reviewed concepts. It does not prescribe downstream selection or implementation."

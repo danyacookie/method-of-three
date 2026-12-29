@@ -1,24 +1,19 @@
-# The Method of Three (Threepair): curah pendapat bertiga dan kritik independen
+# The Method of Three (Threepair): curah pendapat tiga unit kreatif dan kritik independen
 
-Threepair adalah metode kolaborasi kreatif terbuka yang diusulkan Daniel Phomeen pada 29 Desember 2026. Metode ini ditujukan untuk tepat tiga orang, dengan memisahkan penciptaan ide dalam pasangan dari peninjauan oleh orang ketiga yang tidak ikut mengembangkan konsep tersebut.
+Threepair adalah metode kolaborasi kreatif terbuka yang diusulkan Daniel Phomeen pada 29 Desember 2026. Versi 0.2.0 menggunakan tepat tiga unit kreatif yang berbeda: individu, tim atau departemen dengan ukuran yang boleh berbeda. AB merancang dan C meninjau; AC merancang dan B meninjau; BC merancang dan A meninjau. Peninjau tidak ikut merancang konsep yang ditinjau.
 
-## Bagaimana melakukan brainstorming dengan tiga orang?
+## Bagaimana menjalankan brainstorming?
 
-A, B, dan C membentuk tiga pasangan: AB merancang dan C meninjau; AC merancang dan B meninjau; BC merancang dan A meninjau. Setiap orang menjadi rekan pencipta dua kali dan peninjau satu kali.
+1. Frame: tentukan ruang eksplorasi terbuka atau tantangan bersama yang konkret.
+2. Forge: tiga sesi ide berpasangan yang terpisah, sedikitnya satu konsep tertulis per pasangan. Bekukan semua draf awal.
+3. Roast: unit yang bukan rekan pencipta menjelaskan kekuatan, risiko, asumsi dan pertanyaan.
+4. Refine: pasangan awal menanggapi kritik dan mencatat revisi serta tanggapannya.
+5. Handoff: semua unit menerima seluruh konsep yang telah ditinjau dan disempurnakan, minimal tiga. Metode selesai di sini tanpa pemungutan suara, peringkat, pemenang atau implementasi wajib.
 
-1. Sepakati tantangan, tujuan, dan batasan bersama.
-2. Lakukan tiga sesi penciptaan ide secara berurutan, dengan sedikitnya satu konsep tertulis per pasangan.
-3. Idealnya, bekukan ketiga draf sebelum kritik. Peninjau menyebutkan kekuatan, risiko, asumsi, dan usulan pengujian berbiaya rendah.
-4. Setiap pasangan menyempurnakan konsepnya; ketiga orang memilih eksperimen berikutnya berdasarkan bukti.
+## Penerapan dan sikap peserta
 
-## Penerapan dalam desain gim dan produk
+Untuk ide gim dari genre berbeda, dokumen desain gim (GDD), produk, penamaan atau alternatif bagi masalah bisnis. Berkolaborasi, bukan bersaing: jangan sengaja membawa konsep pasangan sebelumnya atau mencoba mengalahkannya. Kritiklah konsep, bukan penciptanya. Independensi dari penciptaan bukan jaminan tidak bias. Pemilihan, validasi, dan implementasi adalah proses terpisah.
 
-Setiap pasangan dapat menyusun dokumen desain gim (GDD) dengan kedalaman sedang: pemain sasaran, putaran permainan, mekanik, daya tarik untuk bermain ulang, ruang lingkup pengerjaan dan prototipe minimum. Tinjauan membantu menemukan ketidakpastian yang perlu diuji. Konsep ini juga dapat diadaptasi untuk lokakarya desain, riset dan pengembangan produk.
+Tidak menjamin orisinalitas maupun hasil unggul; perlu pengujian nyata. Terjemahan berbantuan, belum ditinjau penutur ahli; bahasa Inggris adalah rujukan kanonik.
 
-## Apa bedanya dengan brainstorming berpasangan biasa?
-
-Ciri khasnya adalah rotasi lengkap ketiga pasangan dan peninjau masing-masing, serah terima tertulis, serta pemisahan penciptaan dan kritik. Peninjau bukan pencipta konsep yang ditinjau, tetapi belum tentu bebas dari bias. Lihat [metode terkait](../REFERENCES.md) dan [adaptasi eksperimental untuk agen AI](../AI-AGENTS.md).
-
-Metode ini tidak menjamin orisinalitas atau hasil yang lebih baik; efektivitasnya perlu diuji secara nyata dengan kondisi yang sebanding. Terjemahan berbantuan, belum ditinjau penutur ahli; teks Inggris merupakan rujukan kanonik.
-
-[English canonical methodology](../METHODOLOGY.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology v0.2.0](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

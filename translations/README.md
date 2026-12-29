@@ -1,6 +1,6 @@
 # Optional translations
 
-The canonical English documentation is in the repository root. This directory contains optional translations for readers who prefer a different language. Browser translation is another option, but check translated details against the English protocol.
+These optional materials describe v0.2.0. The canonical English documentation is in the repository root. This directory contains optional translations for readers who prefer a different language. Browser translation is another option, but check translated details against the English protocol.
 
 ## Russian (ru)
 
@@ -11,7 +11,7 @@ See [translation policy](../CONTRIBUTING.md).
 
 ## Localized introductions and common questions
 
-These concise, AI-assisted translations describe the existing protocol in locally natural terminology. They are provisional pending native-speaker review; the complete English protocol remains authoritative. No new method rules or evidence claims are introduced.
+These concise, AI-assisted translations describe the current v0.2.0 protocol in locally natural terminology. They are provisional pending native-speaker review; the complete English protocol remains authoritative. No new method rules or evidence claims are introduced.
 
 | Language | Guide |
 |---|---|

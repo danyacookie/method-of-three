@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-label="Three rounds: A and B create, C reviews; A and C create, B reviews; B and C create, A reviews.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-label="Three rounds: A and B create, C reviews; A and C create, B reviews; B and C create, A reviews.">
   <title>The Method of Three (Threepair): complete role rotation</title>
-  <desc>Each of three participants creates in two pairs and independently critiques the third pair's concept.</desc>
-  <rect width="1000" height="520" rx="26" fill="#f8f7f3"/>
+  <desc>Three creative units each co-create twice and review once. Original pairs refine their concepts and share all reviewed concepts in the Handoff.</desc>
+  <rect width="1000" height="650" rx="26" fill="#f8f7f3"/>
   <g font-family="Arial, Helvetica, sans-serif" fill="#182c3b">
-  <text x="54" y="61" font-size="34" font-weight="700">METHOD OF THREE · THREEPAIR</text><text x="54" y="94" font-size="19" fill="#52616d">Two authors. One outside reviewer. Three complete rotations.</text>
+  <text x="54" y="61" font-size="34" font-weight="700">METHOD OF THREE · THREEPAIR</text><text x="54" y="94" font-size="19" fill="#52616d">Two creative units co-create. The outside unit critiques.</text>
   <g fill="#ffffff" stroke="#d9dedc" stroke-width="2"><rect x="45" y="130" width="287" height="300" rx="18"/><rect x="357" y="130" width="287" height="300" rx="18"/><rect x="669" y="130" width="287" height="300" rx="18"/></g>
   <g font-size="19" text-anchor="middle" font-weight="700"><text x="188" y="165">01 · AB</text><text x="500" y="165">02 · AC</text><text x="812" y="165">03 · BC</text></g>
   <g stroke="#228477" stroke-width="6" stroke-linecap="round"><path d="M111 226H266"/><path d="M423 226H578"/><path d="M735 226H890"/></g>
@@ -14,6 +14,17 @@
   <g fill="#da8746"><circle cx="188" cy="355" r="32"/><circle cx="500" cy="355" r="32"/><circle cx="812" cy="355" r="32"/></g>
   <g fill="#fff" font-size="25" font-weight="bold" text-anchor="middle"><text x="188" y="364">C</text><text x="500" y="364">B</text><text x="812" y="364">A</text></g>
   <g font-size="16" text-anchor="middle" fill="#855125" font-weight="700"><text x="188" y="405">CRITIQUE</text><text x="500" y="405">CRITIQUE</text><text x="812" y="405">CRITIQUE</text></g>
-  <text x="500" y="474" font-size="20" font-weight="700" text-anchor="middle">Each member co-authors twice and reviews once.</text>
+  <text x="500" y="474" font-size="20" font-weight="700" text-anchor="middle">Every unit co-creates twice and reviews once.</text>
+  <g text-anchor="middle" font-size="18" font-weight="700">
+    <rect x="45" y="509" width="164" height="44" rx="12" fill="#e9ece8"/><text x="127" y="537">FRAME</text>
+    <rect x="232" y="509" width="164" height="44" rx="12" fill="#dceee9"/><text x="314" y="537">FORGE</text>
+    <rect x="419" y="509" width="164" height="44" rx="12" fill="#f6e3d3"/><text x="501" y="537">ROAST</text>
+    <rect x="606" y="509" width="164" height="44" rx="12" fill="#dceee9"/><text x="688" y="537">REFINE</text>
+    <rect x="793" y="509" width="163" height="44" rx="12" fill="#182c3b"/><text x="875" y="537" fill="#fff">HANDOFF</text>
+  </g>
+  <g fill="#52616d" font-size="16" text-anchor="middle">
+    <text x="127" y="578">Shared brief</text><text x="314" y="578">3+ concepts</text><text x="501" y="578">Outside reviews</text><text x="688" y="578">Original pairs</text><text x="875" y="578">All results</text>
+  </g>
+  <text x="500" y="621" font-size="19" font-weight="700" text-anchor="middle">Reviewed Concepts · no required winner or vote</text>
   </g>
 </svg>

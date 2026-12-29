@@ -1,24 +1,19 @@
-# The Method of Three (Threepair): lluvia de ideas en equipos de tres y crítica por pares
+# The Method of Three (Threepair): lluvia de ideas en equipos de tres unidades y crítica independiente
 
-Threepair es un método abierto de colaboración creativa propuesto por Daniel Phomeen el 29 de diciembre de 2026. Está diseñado para equipos de exactamente tres personas y separa la generación de ideas en pareja de la evaluación por una tercera persona que no participó en su creación.
+Threepair es un método abierto de colaboración creativa propuesto por Daniel Phomeen el 29 de diciembre de 2026. La versión 0.2.0 requiere exactamente tres unidades creativas distintas: personas, equipos o departamentos que pueden tener tamaños diferentes. AB crea y C revisa; AC crea y B revisa; BC crea y A revisa. El revisor no participó en la creación de ese concepto.
 
-## ¿Cómo organizar una lluvia de ideas con tres personas?
+## ¿Cómo organizar el brainstorming?
 
-Los participantes A, B y C forman las tres parejas posibles: AB crea y C revisa; AC crea y B revisa; BC crea y A revisa. Cada persona es coautora dos veces y revisora una vez.
+1. Frame: definir un campo de exploración abierto o un reto concreto compartido.
+2. Forge: tres sesiones de ideación por parejas separadas; al menos un concepto escrito por pareja. Fijar todos los primeros borradores.
+3. Roast: cada unidad ajena a la autoría identifica fortalezas, riesgos, supuestos y preguntas.
+4. Refine: la pareja original aborda la crítica y registra la versión revisada y su respuesta.
+5. Handoff: las tres unidades comparten todos los conceptos revisados, como mínimo tres. Aquí termina el método, sin votación, clasificación, ganador ni implementación obligatorios.
 
-1. Acordar un reto común, los objetivos y las restricciones.
-2. Realizar tres sesiones sucesivas de ideación por parejas, con al menos un concepto escrito por pareja.
-3. Fijar preferiblemente los tres borradores antes de las críticas. La persona ajena a cada pareja identifica fortalezas, riesgos, supuestos y una prueba económica.
-4. Cada pareja revisa su concepto; las tres personas comparan evidencias y eligen el siguiente experimento.
+## Aplicación y actitud
 
-## ¿Cómo aplicarlo al diseño de videojuegos y productos?
+Sirve para explorar ideas de videojuegos de géneros distintos, redactar un GDD, desarrollar alternativas de producto, nombres o soluciones a un problema empresarial. Colaborar, no competir: empezar cada pareja con una actitud abierta, sin trasladar deliberadamente su idea anterior ni intentar superarla. Criticar la idea, no a sus autores. La independencia de la creación no garantiza imparcialidad. La selección, validación y ejecución posteriores quedan fuera del método.
 
-Cada pareja puede preparar un documento de diseño de juego (GDD) de profundidad intermedia: público, ciclo de juego, mecánicas, rejugabilidad, alcance y prototipo mínimo. La revisión independiente pretende mejorar la decisión sobre qué probar. También puede utilizarse en talleres de diseño, descubrimiento de productos o propuestas de investigación.
+No garantiza originalidad ni mejores resultados; su eficacia debe evaluarse. Traducción asistida, pendiente de revisión lingüística; el original inglés es la referencia.
 
-## ¿En qué se diferencia del brainstorming en pareja?
-
-La unidad distintiva es la rotación completa de las tres parejas y sus respectivos revisores, con una entrega escrita y fases separadas. No es una votación ni hay un crítico permanente. La independencia se refiere a la creación de cada concepto, no a una ausencia de sesgos. Consulta los [métodos relacionados](../REFERENCES.md) y la [adaptación experimental para agentes de IA](../AI-AGENTS.md).
-
-No garantiza originalidad ni mejores resultados; su eficacia específica aún debe compararse con otros procesos mediante pruebas reales y recursos equivalentes. Traducción asistida, pendiente de revisión lingüística; el inglés es la fuente canónica.
-
-[English canonical methodology](../METHODOLOGY.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology v0.2.0](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
