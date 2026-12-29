@@ -1,0 +1,16 @@
+# Related work and intellectual context
+
+The following works help explain why the proposed structure is reasonable and which practices already exist. They are not evidence that Method of Three, the complete combined protocol, has been validated or that it has never previously been described. The formulation was articulated before this focused literature search on 29 December 2026.
+
+| Work | Relevant idea | Difference from Method of Three |
+|---|---|---|
+| Lawrence McGrath (2015), *When Pairing Reduces Scaring: The Effect of Dyadic Ideation on Evaluation Apprehension*, International Journal of Innovation Management, 19(4), 1550039. [DOI](https://doi.org/10.1142/S1363919615500395) | In the studied managerial groups, structuring ideation in dyads reduced apprehension about being evaluated. | The study concerns pair structuring, not the three-member rotation of all distinct author pairs and their outside reviewers. |
+| Henri Lipmanowicz & Keith McCandless, [Troika Consulting](https://www.liberatingstructures.com/troika-consulting), Liberating Structures. | Peer consultation with three people rotating roles; one listens to two others. | The client brings a problem to two consultants. Method of Three instead has two co-authors produce a concept, for subsequent critique by the third. |
+| Henri Lipmanowicz & Keith McCandless, [1-2-4-All](https://www.liberatingstructures.com/1-2-4-all), Liberating Structures. | Individual reflection and small-group exchanges promote participation before the plenary discussion. | Different core group size and purpose; no exhaustive three-person pair rotation with separate critic. |
+| Kate Kaplan (2017), [Facilitating an Effective Design Studio Workshop](https://www.nngroup.com/articles/facilitating-design-studio-workshop/), Nielsen Norman Group. | Sketching, presentation/critique, convergence and prioritization. | Related separation of creation and evaluation, but does not prescribe this exact configuration. |
+| Runa Korde & Paul B. Paulus (2017), *Alternating individual and group idea generation: Finding the elusive synergy*, Journal of Experimental Social Psychology 70, 177–190. [DOI](https://doi.org/10.1016/j.jesp.2016.11.002) | Three experiments found a higher idea count under alternating individual and group ideation than the compared modes. | Supports investigation of structured alternation, not the efficacy of this particular triad. |
+| Bernard A. Nijstad, Wolfgang Stroebe & Hein F. M. Lodewijkx (2003), *Production blocking and idea generation: Does blocking interfere with cognitive processes?*, Journal of Experimental Social Psychology 39, 531–548. [DOI](https://doi.org/10.1016/S0022-1031(03)00040-4) | Delays in expressing ideas during group interaction can disrupt ideation. | Suggests a mechanism for why interaction structure matters; it does not establish superiority for two or three people. |
+
+## Attribution
+
+Proposed arrangement and initial formulation: Daniel Phomeen, 29 December 2026. Prior work is credited for its respective ideas, not claimed as newly invented. The contribution described here is the *specific synthesis and explicit protocol*, not invention of pair brainstorming, peer critique, or rotating roles in isolation.
