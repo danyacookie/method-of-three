@@ -1,5 +1,5 @@
 # The Method of Three (Threepair) — methodology
-**Version 0.2.0 · English canonical text · 29 December 2026**
+**First edition · working English canonical text · 29 December 2026**
 **Concept originator:** Daniel Phomeen
 
 ## 1. Purpose and scope
@@ -107,6 +107,6 @@ A pilot can compare the team's usual ideation process against Threepair with com
 
 ## 8. Origin and license
 
-The original pairing and review arrangement was proposed by Daniel Phomeen on 29 December 2026 in a discussion of collaborative game design. Version 0.2.0 clarifies creative units, participant mindset, and the boundary at reviewed concepts. See [the immutable first edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0), [related work](REFERENCES.md) and [revision history](CHANGELOG.md). No exhaustive novelty search or empirical comparison of the method itself has been performed.
+The original pairing and review arrangement was proposed by Daniel Phomeen on 29 December 2026 in a discussion of collaborative game design. The first edition is being reviewed by the originator. See the [publication record](PUBLICATION.md) and [related work](REFERENCES.md). No exhaustive novelty search or empirical comparison of the method itself has been performed.
 
 The method is freely available to practice. Documentation is licensed under [CC BY 4.0](LICENSE); cite the originator and relevant version.

@@ -1,6 +1,6 @@
 # The Method of Three (Threepair): तीन रचनात्मक इकाइयों के लिए ब्रेनस्टॉर्मिंग और स्वतंत्र समीक्षा
 
-Threepair एक खुली रचनात्मक सहयोग पद्धति है, जिसे Daniel Phomeen ने 29 दिसंबर 2026 को प्रस्तावित किया। v0.2.0 में ठीक तीन अलग रचनात्मक इकाइयाँ चाहिए: व्यक्ति, टीमें या विभाग, जिनके आकार अलग हो सकते हैं। AB विचार बनाते हैं और C समीक्षा करता है; AC के लिए B समीक्षा करता है; BC के लिए A समीक्षा करता है। समीक्षक ने उस अवधारणा को बनाने में भाग नहीं लिया हो।
+Threepair एक खुली रचनात्मक सहयोग पद्धति है, जिसे Daniel Phomeen ने 29 दिसंबर 2026 को प्रस्तावित किया। पहले प्रारूप में ठीक तीन अलग रचनात्मक इकाइयाँ चाहिए: व्यक्ति, टीमें या विभाग, जिनके आकार अलग हो सकते हैं। AB विचार बनाते हैं और C समीक्षा करता है; AC के लिए B समीक्षा करता है; BC के लिए A समीक्षा करता है। समीक्षक ने उस अवधारणा को बनाने में भाग नहीं लिया हो।
 
 ## विचार-मंथन कैसे करें?
 
@@ -16,4 +16,4 @@ Threepair एक खुली रचनात्मक सहयोग पद्
 
 यह मौलिकता या बेहतर परिणाम की गारंटी नहीं देती; परीक्षण ज़रूरी हैं। सहायक अनुवाद, भाषा-समीक्षा बाकी है; अंग्रेज़ी पाठ मानक है।
 
-[English canonical methodology v0.2.0](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

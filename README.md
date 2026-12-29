@@ -1,7 +1,7 @@
 # The Method of Three (Threepair)
 ## A three-unit brainstorming and rotating peer-critique method
 
-**Current edition · v0.2.0 · 29 December 2026**
+**First edition · working text · 29 December 2026**
 
 **Concept originator:** Daniel Phomeen ([danyacookie](https://github.com/danyacookie))
 
@@ -42,7 +42,7 @@ Threepair ends with a collection of at least three reviewed concepts. It is not 
 - [Concept, review, refinement and handoff templates](templates/WORKSHEETS.md)
 - [Related work and research](REFERENCES.md)
 - [Experimental AI-agent adaptation](AI-AGENTS.md)
-- [Version history](CHANGELOG.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0)
+- [Publication record and citation](PUBLICATION.md)
 - [Version and translation policy](CONTRIBUTING.md)
 
 **Origin and license:** Daniel Phomeen proposed Threepair on 29 December 2026. Documentation prepared with AI editorial assistance. Open for anyone to practice; documentation licensed under [CC BY 4.0](LICENSE). Cite the originator and the relevant edition. No claim of worldwide novelty or validated superiority is made.

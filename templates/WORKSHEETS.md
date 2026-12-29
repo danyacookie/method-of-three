@@ -1,4 +1,4 @@
-# Threepair v0.2.0 — copyable worksheets
+# Threepair — first edition — copyable worksheets
 
 ## 1. Frame: shared brief
 
@@ -10,7 +10,7 @@
 - Constraints and shared evidence:
 - What is intentionally open:
 
-## 2. Forge: concept v0.1
+## 2. Forge: initial concept
 
 - Pair AB / AC / BC:
 - Co-author units:

@@ -1,6 +1,6 @@
 # The Method of Three (Threepair): curah pendapat tiga unit kreatif dan kritik independen
 
-Threepair adalah metode kolaborasi kreatif terbuka yang diusulkan Daniel Phomeen pada 29 Desember 2026. Versi 0.2.0 menggunakan tepat tiga unit kreatif yang berbeda: individu, tim atau departemen dengan ukuran yang boleh berbeda. AB merancang dan C meninjau; AC merancang dan B meninjau; BC merancang dan A meninjau. Peninjau tidak ikut merancang konsep yang ditinjau.
+Threepair adalah metode kolaborasi kreatif terbuka yang diusulkan Daniel Phomeen pada 29 Desember 2026. Edisi pertama menggunakan tepat tiga unit kreatif yang berbeda: individu, tim atau departemen dengan ukuran yang boleh berbeda. AB merancang dan C meninjau; AC merancang dan B meninjau; BC merancang dan A meninjau. Peninjau tidak ikut merancang konsep yang ditinjau.
 
 ## Bagaimana menjalankan brainstorming?
 
@@ -16,4 +16,4 @@ Untuk ide gim dari genre berbeda, dokumen desain gim (GDD), produk, penamaan ata
 
 Tidak menjamin orisinalitas maupun hasil unggul; perlu pengujian nyata. Terjemahan berbantuan, belum ditinjau penutur ahli; bahasa Inggris adalah rujukan kanonik.
 
-[English canonical methodology v0.2.0](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

@@ -1,6 +1,6 @@
 # The Method of Three（Threepair）：三方头脑风暴与独立评审
 
-Threepair 是 Daniel Phomeen 于2026年12月29日提出的开放式创意协作方法。v0.2.0 的基本单位是恰好三个独立的创意单元，可以是个人、团队或部门，人数不必相同。三个单元 A、B、C 组成三个搭档：AB 共同构思，C 评审；AC 共同构思，B 评审；BC 共同构思，A 评审。评审者不得参与被评审方案的形成。
+Threepair 是 Daniel Phomeen 于2026年12月29日提出的开放式创意协作方法。第一版的基本单位是恰好三个独立的创意单元，可以是个人、团队或部门，人数不必相同。三个单元 A、B、C 组成三个搭档：AB 共同构思，C 评审；AC 共同构思，B 评审；BC 共同构思，A 评审。评审者不得参与被评审方案的形成。
 
 ## 如何组织三方头脑风暴？
 
@@ -16,4 +16,4 @@ Threepair 是 Daniel Phomeen 于2026年12月29日提出的开放式创意协作�
 
 方法不保证原创性或更好的结果，仍需实际检验。此页为辅助译文，未经母语审校，以英文原文为准。
 
-[English canonical methodology v0.2.0](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

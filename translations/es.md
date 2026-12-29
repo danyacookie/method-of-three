@@ -1,6 +1,6 @@
 # The Method of Three (Threepair): lluvia de ideas en equipos de tres unidades y crítica independiente
 
-Threepair es un método abierto de colaboración creativa propuesto por Daniel Phomeen el 29 de diciembre de 2026. La versión 0.2.0 requiere exactamente tres unidades creativas distintas: personas, equipos o departamentos que pueden tener tamaños diferentes. AB crea y C revisa; AC crea y B revisa; BC crea y A revisa. El revisor no participó en la creación de ese concepto.
+Threepair es un método abierto de colaboración creativa propuesto por Daniel Phomeen el 29 de diciembre de 2026. La primera edición requiere exactamente tres unidades creativas distintas: personas, equipos o departamentos que pueden tener tamaños diferentes. AB crea y C revisa; AC crea y B revisa; BC crea y A revisa. El revisor no participó en la creación de ese concepto.
 
 ## ¿Cómo organizar el brainstorming?
 
@@ -16,4 +16,4 @@ Sirve para explorar ideas de videojuegos de géneros distintos, redactar un GDD,
 
 No garantiza originalidad ni mejores resultados; su eficacia debe evaluarse. Traducción asistida, pendiente de revisión lingüística; el original inglés es la referencia.
 
-[English canonical methodology v0.2.0](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

@@ -1,6 +1,6 @@
 # The Method of Three（Threepair）：3つの創造単位によるブレインストーミングと独立レビュー
 
-Threepair は Daniel Phomeen が2026年12月29日に提案したオープンな協働手法です。v0.2.0 では独立した創造単位がちょうど3つ必要です。個人、チーム、部門のいずれでもよく、人数が同じである必要はありません。AB が考案し C がレビュー、AC が考案し B がレビュー、BC が考案し A がレビューします。レビュアーは対象の企画づくりに参加していません。
+Threepair は Daniel Phomeen が2026年12月29日に提案したオープンな協働手法です。初版では独立した創造単位がちょうど3つ必要です。個人、チーム、部門のいずれでもよく、人数が同じである必要はありません。AB が考案し C がレビュー、AC が考案し B がレビュー、BC が考案し A がレビューします。レビュアーは対象の企画づくりに参加していません。
 
 ## ブレインストーミングの進め方
 
@@ -16,4 +16,4 @@ Threepair は Daniel Phomeen が2026年12月29日に提案したオープンな�
 
 独創性や成果を保証するものではなく、検証が必要です。補助的な翻訳であり、言語面の確認は未実施です。英語版を正本とします。
 
-[English canonical methodology v0.2.0](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

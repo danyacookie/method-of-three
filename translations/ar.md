@@ -1,6 +1,6 @@
 # The Method of Three (Threepair): العصف الذهني لثلاث وحدات إبداعية والمراجعة المستقلة
 
-Threepair منهج مفتوح للتعاون الإبداعي اقترحه Daniel Phomeen في 29 ديسمبر 2026. يتطلب الإصدار 0.2.0 ثلاث وحدات إبداعية مستقلة بالضبط، سواء أفراد أو فرق أو أقسام بأحجام مختلفة. يبتكر AB ويراجع C؛ يبتكر AC ويراجع B؛ يبتكر BC ويراجع A. لا يشارك المراجع في صياغة المفهوم الذي يراجعه.
+Threepair منهج مفتوح للتعاون الإبداعي اقترحه Daniel Phomeen في 29 ديسمبر 2026. تتطلب الصياغة الأولى ثلاث وحدات إبداعية مستقلة بالضبط، سواء أفراد أو فرق أو أقسام بأحجام مختلفة. يبتكر AB ويراجع C؛ يبتكر AC ويراجع B؛ يبتكر BC ويراجع A. لا يشارك المراجع في صياغة المفهوم الذي يراجعه.
 
 ## كيف ننظم جلسة العصف الذهني؟
 
@@ -16,4 +16,4 @@ Threepair منهج مفتوح للتعاون الإبداعي اقترحه Danie
 
 لا يضمن المنهج الأصالة أو نتائج أفضل، ويحتاج إلى اختبار. هذه ترجمة مساعدة تحتاج مراجعة لغوية، والنص الإنجليزي هو المرجع المعتمد.
 
-[English canonical methodology v0.2.0](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [First edition v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

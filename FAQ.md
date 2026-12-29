@@ -1,6 +1,6 @@
 # Threepair FAQ: brainstorming in pairs, peer critique and three creative units
 
-**The Method of Three (Threepair)** is Daniel Phomeen's proposed open ideation and critique method, first formulated and published on 29 December 2026. This FAQ describes v0.2.0. See the [canonical protocol](METHODOLOGY.md) and [original release v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0).
+**The Method of Three (Threepair)** is Daniel Phomeen's proposed open ideation and critique method, first formulated and published on 29 December 2026. This FAQ describes the working first edition. See the [canonical protocol](METHODOLOGY.md) and [publication record](PUBLICATION.md).
 
 ## Is there a brainstorming method for exactly three people, with two creators and one critic?
 
@@ -48,4 +48,4 @@ No. The hypothesis is that separate dialogue and constructive non-author critiqu
 
 ## Who proposed the Method of Three and how can I cite it?
 
-Daniel Phomeen proposed it on 29 December 2026. The initial public edition is [v0.1.0](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0); see [CITATION.cff](CITATION.cff) for current citation metadata. The method is open for practice; documentation is [CC BY 4.0](LICENSE). The date records the known formulation, not an exhaustive claim of worldwide novelty.
+Daniel Phomeen proposed it on 29 December 2026. See the [publication record](PUBLICATION.md) and [CITATION.cff](CITATION.cff) for current citation metadata. The method is open for practice; documentation is [CC BY 4.0](LICENSE). The date records the known formulation, not an exhaustive claim of worldwide novelty.
