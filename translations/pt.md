@@ -12,8 +12,8 @@ Threepair é um método aberto de colaboração criativa proposto por Daniel Pho
 
 ## Aplicação e postura dos participantes
 
-Pode ser usado na criação de jogos de gêneros diferentes, documentos de design de jogo (GDD), descoberta de produtos, naming ou alternativas para um problema de negócios. Colaborar, não competir: não levar deliberadamente o conceito de uma dupla para outra nem tentar superá-lo. Criticar a ideia, não os autores. Independência em relação à autoria não significa imparcialidade absoluta. Seleção, validação e execução posteriores ficam fora do método.
+O método independe da área. Recomenda-se um conceito sólido por dupla; outras ideias podem ficar para ciclos futuros. Cada proposta adicional exige crítica e revisão. Duração e profundidade são acordadas no briefing. O revisor não observa nem discute a criação; recebe apenas o documento fixado e o briefing comum. Gravações são opcionais e exigem consentimento. Colaborar, não competir: não levar deliberadamente o conceito de uma dupla para outra nem tentar superá-lo. Criticar a ideia, não os autores. Independência em relação à autoria não significa imparcialidade absoluta. Seleção, validação e execução posteriores ficam fora do método.
 
 Não garante originalidade ou resultados superiores; requer avaliação prática. Tradução assistida, sujeita a revisão linguística; o texto inglês é o original canônico.
 
-[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

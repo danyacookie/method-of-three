@@ -12,8 +12,8 @@ Threepair は Daniel Phomeen が2026年12月29日に提案したオープンな�
 
 ## 活用と心構え
 
-異なるジャンルのゲーム企画、ゲームデザイン文書（GDD）、商品企画、ネーミング、経営課題への代替案に使えます。競争ではなく協働を重視し、前のペアの企画を意図的に持ち込んだり、超えようとしたりしません。批評は作者ではなく企画に向けます。作成から独立していることは、完全な客観性を保証しません。選択、検証、実装は別のプロセスです。
+分野を問わない手法です。各ペアは強い案を一つ提出することを推奨し、他の案は次のサイクルに残せます。追加の案にも批評と修正が必要です。時間と詳細度は最初に合意します。レビュー担当者は作成を観察・議論せず、確定した文書と共通の概要だけを受け取ります。録音は任意で同意が必要です。競争ではなく協働を重視し、前のペアの企画を意図的に持ち込んだり、超えようとしたりしません。批評は作者ではなく企画に向けます。作成から独立していることは、完全な客観性を保証しません。選択、検証、実装は別のプロセスです。
 
 独創性や成果を保証するものではなく、検証が必要です。補助的な翻訳であり、言語面の確認は未実施です。英語版を正本とします。
 
-[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

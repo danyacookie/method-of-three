@@ -12,8 +12,8 @@ Threepair ist eine offene Methode kreativer Zusammenarbeit, vorgeschlagen von Da
 
 ## Anwendung und Haltung
 
-Für unterschiedliche Spielideen, Game Design Documents (GDD), Produktkonzepte, Namensfindung oder Alternativen zu einem Geschäftsproblem. Zusammenarbeiten statt konkurrieren: keine Konzepte bewusst in andere Paare übertragen und nicht versuchen, die eigene frühere Idee zu übertreffen. Das Konzept kritisieren, nicht die Autoren. Unabhängigkeit von der Entstehung bedeutet keine garantierte Unvoreingenommenheit. Auswahl, Validierung und Umsetzung gehören zu nachgelagerten Verfahren.
+Die Methode ist fachunabhängig. Empfohlen wird ein starkes Konzept pro Paar; weitere Ideen können für spätere Durchläufe aufbewahrt werden. Jede zusätzliche Einreichung braucht Kritik und Überarbeitung. Dauer und Detailgrad legt die Gruppe im Briefing fest. Der Gutachter darf die Entstehung weder beobachten noch besprechen und erhält nur Entwurf und Briefing. Aufzeichnungen sind freiwillig und erfordern Zustimmung. Zusammenarbeiten statt konkurrieren: keine Konzepte bewusst in andere Paare übertragen und nicht versuchen, die eigene frühere Idee zu übertreffen. Das Konzept kritisieren, nicht die Autoren. Unabhängigkeit von der Entstehung bedeutet keine garantierte Unvoreingenommenheit. Auswahl, Validierung und Umsetzung gehören zu nachgelagerten Verfahren.
 
 Die Methode garantiert weder Originalität noch bessere Ergebnisse; praktische Tests sind erforderlich. Unterstützt erstellte Übersetzung, sprachliche Prüfung ausstehend; maßgeblich ist der englische Text.
 
-[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

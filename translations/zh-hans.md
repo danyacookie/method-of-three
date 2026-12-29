@@ -12,8 +12,8 @@ Threepair 是 Daniel Phomeen 于2026年12月29日提出的开放式创意协作�
 
 ## 应用与协作原则
 
-可以为不同类型的游戏构思（例如编写游戏设计文档 GDD），也可以为产品设计、命名、商业问题或研究方案寻找备选思路。不要将搭档之间的合作变成竞赛；每次以开放的态度开始，不刻意搬用前一次的方案。批评针对方案而不是作者。第三方独立于方案的形成，并不保证绝对客观。后续决策、验证和开发属于其他流程。
+本方法不局限于任何领域。建议每组提交一个较强方案，其余可留待后续；每个额外方案都需要评审和完善。参与者在简报阶段约定时间和深度。评审者不得观察或讨论创作过程，仅接收已固定的方案和共同简报。录音须经同意且不是必需的。不要将搭档之间的合作变成竞赛；每次以开放的态度开始，不刻意搬用前一次的方案。批评针对方案而不是作者。第三方独立于方案的形成，并不保证绝对客观。后续决策、验证和开发属于其他流程。
 
 方法不保证原创性或更好的结果，仍需实际检验。此页为辅助译文，未经母语审校，以英文原文为准。
 
-[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

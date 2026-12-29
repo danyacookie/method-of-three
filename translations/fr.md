@@ -12,8 +12,8 @@ Threepair est une méthode ouverte proposée par Daniel Phomeen le 29 décembre 
 
 ## Application et état d'esprit
 
-Explorer des jeux de genres différents, rédiger un document de conception de jeu (GDD), créer des produits, trouver un nom ou proposer des solutions à un problème d'entreprise. Collaborer, ne pas rivaliser : ne pas transférer délibérément le concept d'un autre binôme ni chercher à le surpasser. Critiquer le concept, pas ses auteurs. L'indépendance à l'égard de sa création ne garantit pas l'impartialité. La sélection, la validation et la réalisation sont des processus ultérieurs distincts.
+La méthode est indépendante du domaine. Un concept solide par binôme est recommandé ; les autres idées peuvent être conservées pour un cycle ultérieur. Chaque proposition supplémentaire exige une critique et une révision. Le groupe convient de la durée et du niveau de détail au cadrage. Le critique ne doit ni observer ni discuter la création ; il reçoit le document figé et le brief commun. Les enregistrements sont facultatifs et soumis au consentement. Collaborer, ne pas rivaliser : ne pas transférer délibérément le concept d'un autre binôme ni chercher à le surpasser. Critiquer le concept, pas ses auteurs. L'indépendance à l'égard de sa création ne garantit pas l'impartialité. La sélection, la validation et la réalisation sont des processus ultérieurs distincts.
 
 Ni originalité ni efficacité supérieure ne sont garanties ; des essais sont nécessaires. Traduction assistée, à faire relire ; le texte anglais est la référence.
 
-[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

@@ -12,8 +12,8 @@ Threepair es un método abierto de colaboración creativa propuesto por Daniel P
 
 ## Aplicación y actitud
 
-Sirve para explorar ideas de videojuegos de géneros distintos, redactar un GDD, desarrollar alternativas de producto, nombres o soluciones a un problema empresarial. Colaborar, no competir: empezar cada pareja con una actitud abierta, sin trasladar deliberadamente su idea anterior ni intentar superarla. Criticar la idea, no a sus autores. La independencia de la creación no garantiza imparcialidad. La selección, validación y ejecución posteriores quedan fuera del método.
+El método es independiente del ámbito. Se recomienda un concepto sólido por pareja; las demás ideas pueden reservarse para futuros ciclos. Cada concepto adicional requiere crítica y revisión. El grupo acuerda duración y profundidad en el encuadre. El revisor no observa ni comenta la creación; recibe únicamente el borrador fijado y las instrucciones comunes. Las grabaciones son opcionales y requieren consentimiento. Colaborar, no competir: empezar cada pareja con una actitud abierta, sin trasladar deliberadamente su idea anterior ni intentar superarla. Criticar la idea, no a sus autores. La independencia de la creación no garantiza imparcialidad. La selección, validación y ejecución posteriores quedan fuera del método.
 
 No garantiza originalidad ni mejores resultados; su eficacia debe evaluarse. Traducción asistida, pendiente de revisión lingüística; el original inglés es la referencia.
 
-[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)

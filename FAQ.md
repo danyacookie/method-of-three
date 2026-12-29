@@ -1,55 +1,40 @@
-# Threepair FAQ: brainstorming in pairs, peer critique and three creative units
+# Threepair FAQ
 
-**The Method of Three (Threepair)** is Daniel Phomeen's proposed open ideation and critique method, first formulated and published on 29 December 2026. This FAQ describes the working first edition. See the [canonical protocol](METHODOLOGY.md) and [publication record](PUBLICATION.md).
+## How does brainstorming with two creators and one critic work?
+Three creative units A, B and C form AB, AC and BC. C independently reviews AB, B reviews AC, and A reviews BC. Every unit creates twice and reviews once. See the [methodology](METHODOLOGY.md).
 
-## Is there a brainstorming method for exactly three people, with two creators and one critic?
+## Must there be exactly three people?
+Exactly three distinct units, not necessarily three people. They can be independent groups with different sizes. No shared membership or authorship for the concept being reviewed.
 
-Threepair uses that arrangement in its simplest form. Three creative units A, B and C form AB, AC and BC. C reviews AB's concept, B reviews AC's, and A reviews BC's. The reviewer did not participate in the formation of the concept it reviews. Each unit co-creates twice and reviews once.
+## Is one idea per pair required?
+One strong concept per pair is recommended. Explore freely; keep other promising ideas for later iterations. More than one may be submitted if necessary, but every submission needs its own independent critique and refinement, which can unbalance the workload.
 
-## Can three teams or departments use it instead of three people?
+## Can the ideas be entirely different?
+Yes. Open ideation explores different directions; focused ideation develops alternatives to one challenge. The workflow is the same.
 
-Yes. Exactly three distinct creative units is the invariant; units can consist of different numbers of people. Keep the membership and role boundaries separate throughout the cycle. No one who authored a concept may review it on behalf of the outside unit. Agree on comparable conditions, and apply the non-competitive mindset to every member. A fourth unit changes the structure.
+## What about the timing and depth of the documents?
+There is no prescribed duration, length or specialist content. The triad agrees at Frame. The [worksheets](templates/WORKSHEETS.md) offer adaptable structures.
 
-## Can we brainstorm unrelated ideas, or must everyone solve the same problem?
+## How do we protect independent critique?
+The outside unit does not observe, access or discuss the concept while it is formed. Freeze every submission before sharing critiques. The reviewer receives the common brief and frozen concept, not the creation dialogue. No author participates in the review. After the review is recorded, clarification is permitted. Disclose material leaks.
 
-Both are possible. Open Ideation explores a broad field (e.g. three different games or fashion collections); Focused Ideation generates different responses to a defined challenge (e.g. naming a team or improving a business). The brief changes, but the pairing, independent critique, revision and handoff do not.
+## Can we record the conversations?
+Yes, optionally, with consent and appropriate access controls. Transcripts with participant and phase labels help preserve reasoning for later analysis. They must not leak into independent review. See [recordkeeping guidance](appendices/RECORDKEEPING.md).
 
-## How do you separate idea generation from idea evaluation?
+## Is there a winning pair?
+No. Everyone shares the outcome. The reviewer helps the authors improve the concept; after Handoff the three units can work together on any subsequent development.
 
-Keep the third unit outside each pair's ideation session. Co-authors may develop and question ideas together, but formal critique is a later phase. Freeze all first-draft concept sets before sharing outside reviews. After review, the original pair refines its work and shares the revised concepts with the triad.
+## What do we do with the results?
+Handoff ends Threepair with all Reviewed Concepts. Creation and selection are different tasks. The team chooses a separate process for evaluation, decision and realization. See [optional guidance](appendices/AFTER_HANDOFF.md). It is not a prescribed selection method.
 
-## How do teams avoid competition or bias between pairs?
+## Can one unit create and the other two review together?
+[Reverse Threepair](appendices/REVERSE_THREEPAIR.md) is an optional alternative, not a required or equivalent core method.
 
-Threepair is not a tournament. A participant should approach each pairing afresh rather than trying to outdo their previous idea or another pair. Do not deliberately transfer ideas or use previous sessions as a benchmark. Critique the artifact, not its authors; do not retaliate or reward friends. Independence from creation is not a guarantee of impartiality.
+## Can AI agents participate?
+An [experimental adaptation](AI-AGENTS.md) preserves role and information boundaries. It has not been validated as equivalent to human collaboration.
 
-## How is Threepair different from pair brainstorming, Troika Consulting, 1-2-4-All and Design Studio?
+## Is effectiveness guaranteed?
+No. Independence does not guarantee objectivity, originality or superior results. Threepair is a proposed creation method.
 
-Pair brainstorming or dyadic ideation is a creation format. Threepair combines it with non-author critique and original-pair refinement in a complete rotation. Troika Consulting rotates a client and two consultants, not two co-authors and their subsequent critic. 1-2-4-All expands through groups of different sizes; Design Studio combines sketching and critique without prescribing this exact rotation. See [related work](REFERENCES.md).
-
-## Can Threepair be used for game design and indie game development?
-
-Yes. Each pair might produce a medium-depth GDD with its hook, core loop, mechanics, audience, replayability and constraints. The reviewer identifies uncertainties and suggests improvements. The original pair refines the concept. The result is a collection of reviewed game ideas, not a mandated production plan. See the [examples](METHODOLOGY.md#5-examples-and-possible-cadence) and [worksheets](templates/WORKSHEETS.md).
-
-## Can it be used for product discovery, design workshops, naming or research?
-
-Yes, if three distinct units need to explore concepts or alternative approaches. Adapt the artifact and review to the domain. A small obvious task may not merit three pair sessions.
-
-## What happens after the three critiques?
-
-Each original pair addresses its review and saves a revised concept with a record of its response. The three units reunite or share asynchronously, handing off all reviewed and revised concepts. At least three concepts must have completed the cycle. Threepair ends here: there is no required vote, score, winner, merged concept, prototype or implementation. A separate decision process may follow.
-
-## Can one unit create a concept and the other two review it together?
-
-[Reverse Threepair](appendices/REVERSE_THREEPAIR.md) is an optional alternative for existing or independently developed concepts. It preserves exactly three units but moves the two-unit dialogue to the joint review. It is not a mandatory second method or a validated equivalent of the primary Threepair cycle.
-
-## Can three AI agents brainstorm and critique each other's ideas?
-
-An experimental adaptation uses three stable creative units with isolated creation and reviewer contexts. Critics access the shared brief, frozen concept and authorized evidence, not the pair's brainstorming transcript. A human operator oversees the workflow and downstream decisions. Role-playing three voices in one chat is not equivalent. See [experimental AI-agent protocol](AI-AGENTS.md).
-
-## Does the method guarantee original ideas or better results?
-
-No. The hypothesis is that separate dialogue and constructive non-author critique may help. Compare against usual ideation with similar time and resources; observe distinctness, consequential risks identified and useful revisions. Actual user research and prototypes remain useful downstream. No scientific comparison of Threepair itself has been published here.
-
-## Who proposed the Method of Three and how can I cite it?
-
-Daniel Phomeen proposed it on 29 December 2026. See the [publication record](PUBLICATION.md) and [CITATION.cff](CITATION.cff) for current citation metadata. The method is open for practice; documentation is [CC BY 4.0](LICENSE). The date records the known formulation, not an exhaustive claim of worldwide novelty.
+## Who proposed it?
+Daniel Phomeen, 29 December 2026. [Publication record](PUBLICATION.md), [citation](CITATION.cff), [license](LICENSE).

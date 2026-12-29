@@ -1,114 +1,95 @@
-# The Method of Three (Threepair) — methodology
+# The Method of Three (Threepair)
 **First edition · working English canonical text · 29 December 2026**
+
 **Concept originator:** Daniel Phomeen
 
 ## 1. Purpose and scope
 
-Threepair is a structured ideation and peer-critique method. It helps a small creative system generate distinct concepts through dialogue, examine each concept through an outside perspective, and refine it without turning the process into a competition.
+Threepair is a method of creation. It structures collaborative ideation, independent critique and refinement so that three creative units obtain well-developed, critically examined concepts.
 
-The method may begin with either:
+- **Open ideation:** explore a shared field without requiring the resulting ideas to address the same specific question.
+- **Focused ideation:** develop distinct responses to a defined common challenge.
 
-- **Open ideation:** explore opportunities, for example three different video game concepts across genres and platforms, or different fashion collection concepts.
-- **Focused ideation:** develop alternative responses to one concrete challenge, such as a business problem, a product feature, or a name for a team.
+Both use the same cycle. Threepair does not prescribe domain-specific expertise, the contents of a specialist document, or the depth of a concept. Participants agree on these in their brief.
 
-These are different briefs, not different workflows. Neither requires the concepts to compete for a winner.
-
-**Scope boundary.** Threepair is not an end-to-end startup, product development, decision-making or project management framework. It describes how to obtain critically examined and revised concepts. It ends when the triad receives the results; it does not prescribe how to rank, vote on, select, merge, validate or implement them. Such work belongs to a subsequent process chosen by the participants.
+Threepair ends with the shared collection of **Reviewed Concepts**. Creating and selecting are different tasks. A process designed to generate and improve ideas need not be a process for assessing their comparative merit, choosing one, validating it or implementing it. These later decisions are outside Threepair.
 
 ## 2. The rule of three
 
-The core unit has **exactly three distinct creative units**, A, B and C. A unit can be one person, an independent team or department, or (experimentally) an AI agent or group of agents. The simplest configuration is three people. The units need not be equal in size; they must maintain distinct membership and roles throughout the cycle. A person who helped author a concept must never review it on behalf of the non-author unit.
+There are exactly three distinct creative units, A, B and C. Each may be one individual or an independent group of any size. Members and roles remain distinct throughout the cycle. The three units form every unordered pair once:
 
-| Pair | Co-authors | Outside reviewer |
-|---|---|---|
-| AB | A + B | C |
-| AC | A + C | B |
-| BC | B + C | A |
+| Co-authors | Outside reviewer |
+|---|---|
+| A + B | C |
+| A + C | B |
+| B + C | A |
 
-The reverse ordering is not a new pair. Each creative unit co-creates twice and reviews once. Each pair produces at least one concept, and all its concepts receive critique from the same designated non-author unit. If two genuinely distinct concepts deserve development, retain both; do not manufacture extra concepts to compete with another pair.
+Each unit co-creates twice and reviews once. The pair develops concepts through dialogue; the third unit critiques their output without participating in its creation. Two units cannot supply this outside perspective; four units create a different structure.
 
-Two units cannot supply a non-author reviewer. Four make a different pairing and review structure. A larger organization can use three independent internal teams or run separate triads. No fourth creative unit joins an ongoing cycle.
-
-The outside reviewer is independent **of that concept's creation**, not necessarily unbiased. Every unit shares an interest in the quality of the collective outcome. Larger units may brainstorm and review internally, but they remain one unit for the rotation.
+**One concept per pair is the recommended default.** Each pair explores freely, then selects its strongest concept before submission. Preserve other promising ideas for later iterations. If the pair cannot reasonably settle on one, it may submit more; the assigned reviewer must independently critique every submitted concept, and the original pair must address all those reviews. Additional concepts increase the review and refinement burden and may unbalance the cycle. The goal is depth, not quantity.
 
 ## 3. Participant Mindset
 
-- **Collaborate, don't compete.** The goal is to develop and critically examine ideas, not to outperform the other pairs or your own previous contribution.
-- **Start fresh.** Approach each pairing on its own terms. Do not import a previous pairing's concept as a benchmark or steer the new collaborator toward it. People cannot erase memory; unavoidable prior knowledge is not a failure. Avoid deliberately carrying over, comparing or optimizing against the other pairs' work.
-- **Protect the making phase.** Co-authors can ask constructive questions, but the outside unit does not join, observe or steer their ideation. Freeze every first draft before sharing reviews.
-- **Critique the concept, not the authors.** Review in good faith. Identify what works, material risks, missing facts, and helpful questions. A review is not revenge, a display of superiority, or a veto. Distinguish fact from opinion, inference and uncertainty.
-- **Shared success.** The quality of any pair's outcome benefits everyone. No permanent critic, rival or winning pair. Limit bias through role boundaries and comparable working conditions, not a promise of perfect objectivity.
+- **Collaborate, don't compete.** There are no winners or losers. The success of any concept benefits all three units. The number of ideas and the strength of a critique are not personal scores.
+- **Start fresh.** Treat each pairing as its own dialogue. Do not intentionally transfer, compare or attempt to outperform ideas from another pairing. Participants cannot erase their memories; the rule is against deliberate contamination, not involuntary recollection.
+- **Protect the information boundary.** Outside units must not see, listen to, observe, influence or discuss a concept during its formation. This applies to every member of every unit, including informal messages, shared documents and recordings. All submitted first drafts are frozen before outside critique begins. The reviewer receives the common brief and frozen submission, not the creation transcript or private intermediates. Authors do not defend or explain the concept during the independent review. Clarification is possible only after the review is recorded.
+- **Critique the concept, not its creators.** Seek to improve it; state strengths, meaningful concerns and constructive suggestions. Separate evidence, assumptions, opinions and uncertainty. Neither retaliation nor veto belongs in the review.
+- **Shared ownership of the outcome.** The reviewer contributes constructively from a different position, not as an opponent. At Handoff the three units reunite. If any concept is pursued afterward, all three can become co-creators in that subsequent work while retaining its original authorship record.
 
-These principles apply to every individual within a larger creative unit. Equal group sizes are not required; agree on reasonably comparable time, resources and review effort. Adapt the scale to the task, rather than adding meetings to satisfy an arbitrary quota.
+All participants are responsible for the integrity of the boundaries. Independence means independence from formation of that particular concept, not guaranteed impartiality. If material leakage occurs before review, disclose it and agree whether to repeat the affected phase or label the output as a deviation rather than a clean cycle.
 
 ## 4. One complete cycle
 
-The following five stages describe one path. The names are shorthand, not extra roles or ceremonies.
-
 ### Stage 1 — Frame
 
-1. The three units agree what they are exploring: an open creative field or a focused challenge.
-2. Record the intended audience, genuine constraints, resources, timeframe and any relevant shared facts. Do not prescribe an answer or a winner.
-3. Identify units A, B and C, their membership and the pairing order. Give each pair comparable working conditions and reserve time for critique and revision.
-
-The brief may be a broad invitation to propose different ideas. It need not contain a selection rubric.
+The three units establish a common brief: creative field or challenge, context, intended outcome, constraints, relevant shared information, unit membership, pairing order, expected depth and document requirements. Agree on time, resources and review effort appropriate to the task; Threepair has no universal duration, length or level of detail. Agree on the information-sharing boundaries and how to keep records. Do not prescribe an answer or a winner.
 
 ### Stage 2 — Forge
 
-1. Conduct all three pair sessions AB, AC and BC separately, sequentially or on different days. The non-author unit takes no part in the pair's ideation.
-2. Each pair brainstorms and develops at least one coherent written concept. Include enough context, rationale, assumptions and practical detail for a reviewer to understand it without an author presentation.
-3. Give each artifact a stable ID, co-author units, date and version; freeze **all three first-draft sets** before distributing critiques.
+Each of AB, AC and BC holds a separate creative dialogue without the outside unit. Explore alternatives freely, develop a coherent concept and aim to submit one strong concept per pair. Archive non-submitted ideas if useful.
 
-For a game, a medium-depth GDD might cover the hook, audience, game loop, mechanics, replayability, visual direction, scope, biggest uncertainties and a possible small prototype. 3–5 pages is an optional example, not a requirement. For a name, financial idea or product concept, use a suitable lighter or different artifact.
+Produce a self-contained concept document sufficient for an outside reviewer to understand the idea, its intention, rationale, context, assumptions, constraints and relevant uncertainties. Let the brief determine the actual detail and specialist contents. Identify its authors, ID and version. Freeze all three pairs' submissions before releasing any for review.
 
 ### Stage 3 — Roast
 
-1. Route every frozen AB concept to C, every AC concept to B, and every BC concept to A. An outside unit can review collectively within itself.
-2. Review the written artifact without the authors defending it or joining the review. Record your understanding, strengths worth keeping, material risks, assumptions, questions, and suggestions or evidence worth seeking.
-3. Return the written critique to its original pair. A named risk or possible test is advice, not a demand to carry it out. The reviewer cannot remove a concept or choose a winner.
+Send each frozen submission only to its assigned non-author unit. Without the authors present, that unit records a constructive independent critique. It may discuss the concept internally if it consists of multiple members.
+
+The review should identify the concept and version, explain the reviewer's understanding, mark strengths worth preserving, identify consequential concerns or unanswered questions, and offer reasoned suggestions where useful. Distinguish known facts from assumptions. Return the recorded critique to the original pair; do not select, score or veto a concept.
 
 ### Stage 4 — Refine
 
-1. The original co-authors reconvene as a pair; the reviewer does not become a third co-author.
-2. Consider each substantive review point. Change, retain with rationale, mark an open question, or record evidence needed later. Clarification with a reviewer is allowed after the independent critique is recorded.
-3. Save a revised concept and a brief response to the critique. Preserve the frozen original and the independent review. A reasoned decision to retain an element is a legitimate refinement; do not change a concept just to satisfy a critique.
+The original pair reconvenes, considers the recorded critique and revises the concept. For each substantive point, record the response: change, retain with rationale, defer as an open question, or note the information needed. Clarification is permitted after the independent review is complete; the original pair owns the refinement within this cycle.
+
+Save the revised concept alongside the frozen original, review and response. A justified decision to retain an element is a valid result. The revised document should stand on its own.
 
 ### Stage 5 — Handoff
 
-1. Bring the three units together again to share their revised concepts. Supply the original, critique, and revised version with a concise response for every concept.
-2. Check only that the cycle is complete: all three pairings produced at least one concept, each concept has the assigned non-author review, and each pair has addressed that review.
-3. End the method with the **Reviewed Concepts** collection. There are at least three reviewed and refined concepts, no required winner, and no forced ranking or merging. All three units share the output of the cycle.
+The three units reunite and share every reviewed concept and its record: frozen submission, critique, revised concept and response. Confirm that all three pairings occurred and every submitted concept received its assigned independent critique and original-pair response. The expected output is three Reviewed Concepts; additional submitted concepts are included if fully reviewed and refined.
 
-The handoff can be asynchronous. It does not erase authorship of the artifacts, but it does end the division of ideas into competing pair outputs. What happens next is a separate decision.
+All three units now have the complete set. There is no competition, ranking, vote, selection or required implementation. Handoff completes the method, not necessarily the wider creative project.
 
-## 5. Examples and possible cadence
+## 5. Records and supporting documentation
 
-**Open ideation:** three people want to develop a small game. AB proposes a physics-based co-op game, AC a tactical duel, BC a social stealth concept. C critiques AB, B critiques AC, A critiques BC. Each pair refines its concept; the three return with reviewed alternatives without having to declare a winner.
+Threepair recommends a consistent, adaptable structure for the brief, concept submission, critique, refinement and handoff. See the [worksheets](templates/WORKSHEETS.md). These are scaffolds, not mandatory domain-specific checklists. Participants set what is needed to understand, critique and continue each concept.
 
-**Focused ideation:** three departments explore how to improve a company's financial position. Each pairing develops its own response to the shared brief, the respective outside department critiques it, and the original pair revises it. The company can subsequently employ its own financial analysis and governance process; Threepair does not grant authority to implement a proposal.
-
-A possible substantial workshop cadence: 15 minutes for Frame; 60–90 minutes per Forge session; 30–45 minutes of independent review per unit; 30–60 minutes of refinement per pair; a short Handoff. Compress or expand to suit the subject. These are examples, not required durations or productivity guarantees.
+Preserve enough context to understand why decisions were made, not just what was decided. Where participants consent and information can be protected, recording creative dialogues and review discussions or monologues, transcribing them with speaker and phase labels, and linking them to their resulting documents can preserve valuable context for later human or AI analysis. Recordings are optional, and the independent review boundary applies to them as strictly as to written drafts. See [recordkeeping guidance](appendices/RECORDKEEPING.md).
 
 ## 6. What happens after Threepair?
 
-Use the Reviewed Concepts as inputs to whatever process suits the task. For example, independent user research, feasibility assessment, further brainstorming, experiments, or a separate collective decision can follow. None of these is a prescribed Threepair stage, and the order and selection mechanism are deliberately unspecified.
+Selection, prioritization, validation and realization require different tools and decisions. Participants may choose a suitable subsequent process and work together as a full triad. [Optional guidance after Handoff](appendices/AFTER_HANDOFF.md) explains possible next steps; it is not a continuation of the method or a required selection procedure.
 
-If the individual units already have concepts and want joint critique, [Reverse Threepair](appendices/REVERSE_THREEPAIR.md) is an optional 1+2 alternative. It is not a required stage, selection method, or validated equivalent of the primary 2+1 method.
+[Reverse Threepair](appendices/REVERSE_THREEPAIR.md) is an optional 1+2 alternative for independent author units seeking joint critique, not a second equal core method.
 
-A separate method for subsequent selection and assessment is an open research direction. Because every unit contributed to two of the three pairings, simply asking the three units to vote may reproduce ownership bias. We do not assert a superior voting or decision rule without testing. Any future extension must remain optional and distinguishable from the core.
+## 7. Rules and flexibility
 
-## 7. Limitations and evaluation
+**Fixed:** exactly three distinct creative units; all three unordered pairs; protected co-creation; frozen submissions; independent critique from the corresponding outside unit; original-pair refinement; shared handoff of all reviewed concepts.
 
-Threepair is a proposed protocol, not a scientifically validated claim of superior creativity or guaranteed originality. It may help to protect dialogue, diversify perspectives and make critique useful. Costs and limitations include sequential sessions, fatigue, domination within a pair, contamination between pairings, unequal resources across larger units, reciprocity bias, and blind spots of a single outside unit. An outside reviewer is not a substitute for actual users, customers, experts or evidence.
+**Recommended:** one strong concept per pair; comparable working conditions; constructive, non-competitive participation; clear accessible records.
 
-A pilot can compare the team's usual ideation process against Threepair with comparable person-time. Observe distinctness of concepts, new consequential risks discovered, useful changes after critique, artifact quality, and participant perceptions of fairness and fatigue. Later prototype outcomes can inform evaluation, but prototyping is outside the required cycle. Do not generalize from one workshop.
+**Adaptable:** subject, unit size, depth, duration, resources, formats, scheduling, optional recording and downstream process.
 
-**Fixed:** exactly three creative units; all three unordered pairs; protected co-creation; frozen concept sets; critique from the respective non-author unit; original-pair refinement; shared handoff of all outputs.
-
-**Adaptable:** participants within each unit, subject, time, artifact depth, one or more concepts per pair, review format and downstream workflow.
+Threepair does not guarantee originality, complete objectivity or superior results. Its effectiveness may vary with participants, context and adherence to the rules.
 
 ## 8. Origin and license
 
-The original pairing and review arrangement was proposed by Daniel Phomeen on 29 December 2026 in a discussion of collaborative game design. The first edition is being reviewed by the originator. See the [publication record](PUBLICATION.md) and [related work](REFERENCES.md). No exhaustive novelty search or empirical comparison of the method itself has been performed.
-
-The method is freely available to practice. Documentation is licensed under [CC BY 4.0](LICENSE); cite the originator and relevant version.
+Daniel Phomeen proposed Threepair on 29 December 2026. The first edition is under author review. See the [publication record](PUBLICATION.md). The method is open to practice; documentation is licensed under [CC BY 4.0](LICENSE). Cite the originator and relevant edition.

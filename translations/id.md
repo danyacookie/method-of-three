@@ -12,8 +12,8 @@ Threepair adalah metode kolaborasi kreatif terbuka yang diusulkan Daniel Phomeen
 
 ## Penerapan dan sikap peserta
 
-Untuk ide gim dari genre berbeda, dokumen desain gim (GDD), produk, penamaan atau alternatif bagi masalah bisnis. Berkolaborasi, bukan bersaing: jangan sengaja membawa konsep pasangan sebelumnya atau mencoba mengalahkannya. Kritiklah konsep, bukan penciptanya. Independensi dari penciptaan bukan jaminan tidak bias. Pemilihan, validasi, dan implementasi adalah proses terpisah.
+Metode ini tidak terikat bidang tertentu. Satu konsep kuat per pasangan disarankan; simpan gagasan lain untuk siklus mendatang. Setiap konsep tambahan memerlukan kritik dan revisi. Waktu dan kedalaman ditentukan dalam pengarahan awal. Peninjau tidak mengamati atau membahas proses penciptaan; ia menerima dokumen beku dan pengarahan bersama. Rekaman bersifat opsional dengan persetujuan. Berkolaborasi, bukan bersaing: jangan sengaja membawa konsep pasangan sebelumnya atau mencoba mengalahkannya. Kritiklah konsep, bukan penciptanya. Independensi dari penciptaan bukan jaminan tidak bias. Pemilihan, validasi, dan implementasi adalah proses terpisah.
 
 Tidak menjamin orisinalitas maupun hasil unggul; perlu pengujian nyata. Terjemahan berbantuan, belum ditinjau penutur ahli; bahasa Inggris adalah rujukan kanonik.
 
-[English canonical methodology](../METHODOLOGY.md) · [Related work](../REFERENCES.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
+[English canonical methodology](../METHODOLOGY.md) · [AI-agent adaptation](../AI-AGENTS.md) · [Publication record](../PUBLICATION.md) · [Citation](../CITATION.cff) · [CC BY 4.0](../LICENSE)
