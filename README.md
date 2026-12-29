@@ -33,9 +33,7 @@ This is a proposed method, not a scientifically validated claim of greater creat
 
 - [Complete methodology and workshop protocol](METHODOLOGY.md)
 - [Frequently asked questions: brainstorming, design critique and related methods](FAQ.md)
-- [Частые вопросы о брейншторме втроём](translations/faq-ru.md)
 - [Citable first edition v0.1.0 (29 December 2026)](https://github.com/danyacookie/method-of-three/releases/tag/v0.1.0)
-- [Русская версия](translations/ru.md)
 - [Concept and critique templates](templates/WORKSHEETS.md)
 - [Related work and research](REFERENCES.md)
 - [Experimental AI-agent adaptation](AI-AGENTS.md)

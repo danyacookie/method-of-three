@@ -3,6 +3,7 @@
 ## Unreleased — discoverability and documentation
 
 - Clarified the method in the README; added linked English and Russian FAQs covering common brainstorming, design critique, game design and AI-agent questions.
+- Kept all main public documentation in English; optional translations are available only through the separate translations directory.
 - No change to the protocol, origin date or frozen v0.1.0 release.
 
 ## 0.1.0 — 2026-12-29
