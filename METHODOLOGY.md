@@ -93,6 +93,8 @@ A possible substantial workshop cadence: 15 minutes for Frame; 60–90 minutes p
 
 Use the Reviewed Concepts as inputs to whatever process suits the task. For example, independent user research, feasibility assessment, further brainstorming, experiments, or a separate collective decision can follow. None of these is a prescribed Threepair stage, and the order and selection mechanism are deliberately unspecified.
 
+If the individual units already have concepts and want joint critique, [Reverse Threepair](appendices/REVERSE_THREEPAIR.md) is an optional 1+2 alternative. It is not a required stage, selection method, or validated equivalent of the primary 2+1 method.
+
 A separate method for subsequent selection and assessment is an open research direction. Because every unit contributed to two of the three pairings, simply asking the three units to vote may reproduce ownership bias. We do not assert a superior voting or decision rule without testing. Any future extension must remain optional and distinguishable from the core.
 
 ## 7. Limitations and evaluation

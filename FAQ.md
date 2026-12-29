@@ -38,6 +38,10 @@ Yes, if three distinct units need to explore concepts or alternative approaches.
 
 Each original pair addresses its review and saves a revised concept with a record of its response. The three units reunite or share asynchronously, handing off all reviewed and revised concepts. At least three concepts must have completed the cycle. Threepair ends here: there is no required vote, score, winner, merged concept, prototype or implementation. A separate decision process may follow.
 
+## Can one unit create a concept and the other two review it together?
+
+[Reverse Threepair](appendices/REVERSE_THREEPAIR.md) is an optional alternative for existing or independently developed concepts. It preserves exactly three units but moves the two-unit dialogue to the joint review. It is not a mandatory second method or a validated equivalent of the primary Threepair cycle.
+
 ## Can three AI agents brainstorm and critique each other's ideas?
 
 An experimental adaptation uses three stable creative units with isolated creation and reviewer contexts. Critics access the shared brief, frozen concept and authorized evidence, not the pair's brainstorming transcript. A human operator oversees the workflow and downstream decisions. Role-playing three voices in one chat is not equivalent. See [experimental AI-agent protocol](AI-AGENTS.md).

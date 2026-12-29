@@ -42,6 +42,7 @@ Threepair ends with a collection of at least three reviewed concepts. It is not 
 - [Concept, review, refinement and handoff templates](templates/WORKSHEETS.md)
 - [Related work and research](REFERENCES.md)
 - [Experimental AI-agent adaptation](AI-AGENTS.md)
+- [Optional appendix: Reverse Threepair (1+2)](appendices/REVERSE_THREEPAIR.md)
 - [Publication record and citation](PUBLICATION.md)
 - [Version and translation policy](CONTRIBUTING.md)
 

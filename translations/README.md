@@ -6,6 +6,7 @@ These optional materials describe the working first edition. The canonical Engli
 
 - [Methodology](ru.md)
 - [FAQ](faq-ru.md)
+- [Optional Reverse Threepair appendix](reverse-ru.md)
 
 See [translation policy](../CONTRIBUTING.md).
 
